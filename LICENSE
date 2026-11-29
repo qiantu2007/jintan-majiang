@@ -1,6 +1,16 @@
 版权所有 © 2026 qiantu2007（金坛麻将）。保留所有权利。
 
-本仓库中的全部代码、图像、音频与文字，未经版权所有者书面授权，不得复制、修改、合并、发布、分发、再许可或出售。
+除下面列出的第三方内容外，本仓库中的全部代码、图像、音频与文字，未经版权所有者书面授权，不得复制、修改、合并、发布、分发、再许可或出售。
+
+第三方内容（按各自的授权使用，不受上面条款限制）：
+- font-brush.woff2、font-script.woff2：裁剪自 Ma Shan Zheng（马善政毛笔楷书）和 Zhi Mang Xing（志莽行书），以 SIL Open Font License 1.1 授权，全文见 OFL.txt。
+- 页面里的麻将牌面图案：Wikimedia Commons 上 Shizhao 的中式麻将牌矢量图（作者声明放入公有领域），图案源自 GNU FreeSerif 字体（GPL 授权，附字体例外条款）。
+- 首页诗句：古人原句，属公有领域。
 
 Copyright © 2026 qiantu2007 (Jintan Mahjong). All rights reserved.
-No part of this repository may be copied, modified, published, distributed, sublicensed or sold without prior written permission.
+Except for the third-party content listed below, no part of this repository may be copied, modified, published, distributed, sublicensed or sold without prior written permission.
+
+Third-party content (used under its own terms, not covered by the above):
+- font-brush.woff2, font-script.woff2: subsets of Ma Shan Zheng and Zhi Mang Xing, licensed under the SIL Open Font License 1.1 (full text in OFL.txt).
+- Mahjong tile artwork in the page: Shizhao's Chinese mahjong tile SVGs on Wikimedia Commons (released into the public domain by the author), derived from glyphs of GNU FreeSerif (GPL with font exception).
+- Classical poems quoted on the home screen: public domain.
